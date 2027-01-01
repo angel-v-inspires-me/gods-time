@@ -18,17 +18,17 @@
 <p class="tagline" data-key="tagline">His Word. Every Hour.</p>
 <p class="intro" data-key="intro">Bring Scripture into your daily life with Bible verses connected to the time of day.</p>
 <div class="stores">
-<a class="store android" href="https://play.google.com/store/apps/details?id=com.angelvinspiresme.godstime"><span class="device" aria-hidden="true">▶</span><span><small data-key="android">Android</small><strong data-key="google">View on Google Play</strong></span><span class="arrow" aria-hidden="true">›</span></a>
+<a class="store android" href="https://play.google.com/store/apps/details?id=com.angelvinspiresme.godstime"><span class="device" aria-hidden="true">▶</span><span><small data-key="android">Android</small><strong data-key="google">Download on Google Play</strong></span><span class="arrow" aria-hidden="true">›</span></a>
 <div class="store apple"><span class="device" aria-hidden="true">📱</span><span><small>iPhone</small><strong>App Store</strong><small data-key="coming">iPhone version in preparation</small></span></div>
 </div>
-<p class="status" data-key="status">The Android release is awaiting publication. If the listing is not available yet, please check back.</p>
+<p class="status" data-key="status">Officially released on Google Play! Download God's Time for free on Android.</p>
 <div class="details"><span data-key="free">Always free</span><span data-key="ads">No ads</span><span data-key="languages">English &amp; Spanish</span></div>
 </main>
 <footer data-key="footer">God is good, all the time.</footer>
 <script>
 const translations={
-en:{tagline:"His Word. Every Hour.",intro:"Bring Scripture into your daily life with Bible verses connected to the time of day.",android:"Android",google:"View on Google Play",coming:"iPhone version in preparation",status:"The Android release is awaiting publication. If the listing is not available yet, please check back.",free:"Always free",ads:"No ads",languages:"English & Spanish",footer:"God is good, all the time."},
-es:{tagline:"Su Palabra. Cada hora.",intro:"Incorpora la Escritura a tu vida diaria con versículos bíblicos relacionados con la hora del día.",android:"Android",google:"Ver en Google Play",coming:"Versión para iPhone en preparación",status:"La versión de Android está pendiente de publicación. Si aún no está disponible, vuelve pronto.",free:"Siempre gratis",ads:"Sin anuncios",languages:"Inglés y español",footer:"Dios es bueno, todo el tiempo."}
+en:{tagline:"His Word. Every Hour.",intro:"Bring Scripture into your daily life with Bible verses connected to the time of day.",android:"Android",google:"Download on Google Play",coming:"iPhone version in preparation",status:"Officially released on Google Play! Download God's Time for free on Android.",free:"Always free",ads:"No ads",languages:"English & Spanish",footer:"God is good, all the time."},
+es:{tagline:"Su Palabra. Cada hora.",intro:"Incorpora la Escritura a tu vida diaria con versículos bíblicos relacionados con la hora del día.",android:"Android",google:"Descargar en Google Play",coming:"Versión para iPhone en preparación",status:"¡Ya disponible en Google Play! Descarga God's Time gratis en Android.",free:"Siempre gratis",ads:"Sin anuncios",languages:"Inglés y español",footer:"Dios es bueno, todo el tiempo."}
 };
 function setLanguage(lang){document.documentElement.lang=lang;document.querySelectorAll("[data-key]").forEach(el=>el.textContent=translations[lang][el.dataset.key]);document.getElementById("en").setAttribute("aria-pressed",String(lang==="en"));document.getElementById("es").setAttribute("aria-pressed",String(lang==="es"));try{localStorage.setItem("gods-time-language",lang)}catch(e){}}
 document.getElementById("en").addEventListener("click",()=>setLanguage("en"));document.getElementById("es").addEventListener("click",()=>setLanguage("es"));let lang;try{lang=localStorage.getItem("gods-time-language")}catch(e){}setLanguage(lang==="es"||lang!=="en"&&navigator.language.toLowerCase().startsWith("es")?"es":"en");
